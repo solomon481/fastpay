@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+    <!DOCTYPE html>
+<ht lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FastPay Bank</title>
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,Helvetica,sans-serif;
+}
+
+body{
+background:#f4f7fb;
+color:#222;
+}
+
+header{
+background:#fff;
+padding:18px 8%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+box-shadow:0 3px 15px rgba(0,0,0,.08);
+position:fixed;
+width:100%;
+top:0;
+z-index:100;
+}
+
+.logo{
+font-size:30px;
+font-weight:bold;
+color:#0b5cff;
+}
+
+.logo span{
+color:#111;
+}
+
+nav a{
+text-decoration:none;
+margin-left:30px;
+color:#333;
+font-weight:bold;
+transition:.3s;
+}
+
+nav a:hover{
+color:#0b5cff;
+}
+
+.hero{
+margin-top:90px;
+min-height:90vh;
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:80px 8%;
+background:linear-gradient(135deg,#0b5cff,#001d4d);
+color:white;
+flex-wrap:wrap;
+}
+
+.hero-text{
+max-width:550px;
+}
+
+.hero-text h1{
+font-size:55px;
+margin-bottom:20px;
+}
+
+.hero-text p{
+font-size:18px;
+line-height:1.8;
+margin-bottom:30px;
+}
+
+.btn{
+display:inline-block;
+padding:15px 35px;
+background:#fff;
+color:#0b5cff;
+text-decoration:none;
+font-weight:bold;
+border-radius:8px;
+transition:.3s;
+}
+
+.btn:hover{
+transform:translateY(-3px);
+}
+
+.login-box{
+background:white;
+padding:35px;
+border-radius:15px;
+width:350px;
+box-shadow:0 10px 40px rgba(0,0,0,.25);
+color:#333;
+}
+
+.login-box h2{
+margin-bottom:20px;
+}
+
+.login-box input{
+width:100%;
+padding:15px;
+margin:10px 0;
+border:1px solid #ddd;
+border-radius:8px;
+}
+
+.login-box button{
+width:100%;
+padding:15px;
+background:#0b5cff;
+border:none;
+color:white;
+font-size:16px;
+border-radius:8px;
+cursor:pointer;
+}
+
+.services{
+padding:80px 8%;
+text-align:center;
+}
+
+.services h2{
+font-size:40px;
+margin-bottom:40px;
+}
+
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:25px;
+}
+
+.card{
+background:white;
+padding:30px;
+border-radius:15px;
+box-shadow:0 10px 30px rgba(0,0,0,.08);
+transition:.3s;
+}
+
+.card:hover{
+transform:translateY(-10px);
+}
+
+.card h3{
+margin-bottom:15px;
+color:#0b5cff;
+}
+
+.stats{
+background:#0b5cff;
+padding:70px 8%;
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(180px,1fr));
+gap:20px;
+text-align:center;
+color:white;
+}
+
+.stats h1{
+font-size:50px;
+}
+
+footer{
+background:#001534;
+color:white;
+padding:50px;
+text-align:center;
+}
+
+@media(max-width:900px){
+
+.hero{
+text-align:center;
+justify-content:center;
+}
+
+.hero-text{
+margin-bottom:50px;
+}
+
+.hero-text h1{
+font-size:40px;
+}
+
+.login-box{
+width:100%;
+max-width:400px;
+}
+
+}
+</style>
+
+</head>
+
+<>
+
+<header>
+
+<div class="logo">
+Fast<span>Pay</span>
+</div>
+
+<nav>
+
+<a href="#">Home</a>
+<a href="#">Accounts</a>
+<a href="#">Loans</a>
+<a href="#">Cards</a>
+<a href="#">Support</a>
+
+</nav>
+
+</header>
+
+<section class="hero">
+
+<div class="hero-text">
+
+<h1>Bank Smarter With FastPay Bank</h1>
+
+<p>
+
+Experience secure online banking with fast transfers,
+business accounts, savings plans, virtual cards,
+and 24/7 customer support.
+
+</p>
+
+<a href="#" class="btn">
+Open Account
+</a>
+
+</div>
+
+<div class="login-box">
+
+<h2>Internet Banking</h2>
+
+<input type="text" placeholder="Username">
+
+<input type="password" placeholder="Password">
+
+<button onclick="login()">
+
+Secure Login
+
+</button>
+
+</div>
+
+</section>
+
+<section class="services">
+
+<h2>Our Banking Services</h2>
+
+<div class="grid">
+
+<div class="card">
+
+<h3>💳 Digital Banking</h3>
+
+<p>
+
+Manage your money anytime from anywhere.
+
+</p>
+
+</div>
+
+<div class="card">
+
+<h3>🏦 Savings Accounts</h3>
+
+<p>
+
+Flexible savings plans with attractive interest.
+
+</p>
+
+</div>
+
+<div class="card">
+
+<h3>💰 Business Banking</h3>
+
+<p>
+
+Designed for startups and large companies.
+
+</p>
+
+</div>
+
+<div class="card">
+
+<h3>📈 Investment Plans</h3>
+
+<p>
+
+Grow your wealth with secure investments.
+
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<section class="stats">
+
+<div>
+
+<h1>2M+</h1>
+
+<p>Customers</p>
+
+</div>
+
+<div>
+
+<h1>150+</h1>
+
+<p>Countries</p>
+
+</div>
+
+<div>
+
+<h1>99.9%</h1>
+
+<p>Secure Transactions</p>
+
+</div>
+
+<div>
+
+<h1>24/7</h1>
+
+<p>Support</p>
+
+</div>
+
+</section>
+
+<footer>
+
+<h2>FastPay Bank</h2>
+
+<p>
+
+Secure • Trusted • Reliable Banking
+
+</p>
+
+<br>
+
+<p>
+
+© 2026 FastPay Bank. All Rights Reserved.
+
+</p>
+
+</footer>
+
+<script>
+
+function login(){
+
+alert("This is a demo homepage. Connect it to your backend to enable login.");
+
+}
+
+</script>
+
+</body>
+</html>
